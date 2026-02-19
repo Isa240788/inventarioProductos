@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS Interno -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Sistema de Inventario de Productos</title>
+</head>
+<body>
+    <!-- Título principal -->
+    <h1>Inventario de Productos 🛒</h1>
+    
+    <!-- Sección de Inventario con claves variadas -->
+    <div class="section">
+        <h2>Inventario (Map)📦</h2>
+
+        <!-- Controles para manipular el inventario -->
+        <div class="controles">
+
+            <input type="text" id="clave" placeholder="Clave (string/objeto/num)" />
+            <input type="number" id="valor" placeholder="Cantidad" />
+
+            <!-- Botones de acción -->
+            <button id="agregar-map">Agregar</button>
+            <button id="buscar-map" class="btn-secundario">Buscar</button>
+            <button id="eliminar-map" class="btn-danger">Eliminar</button>
+        </div>
+
+        <!-- Contenedor para mostrar la lista del inventario -->
+        <div id="lista-map" class="lista"></div>
+        <div id="mensaje"></div>
+
+        <!-- Información sobre Map -->
+        <div class="info">
+            Map permite claves de cualquier tipo: cadenas, objetos, números, etc.
+        </div>
+        
+    </div>
+
+    <!-- Seccion SET: Clientes únicos -->
+    <div class="section">
+        <h2>Clientes Únicos (Set)👥</h2>
+        <!-- Controles para manipular los clientes -->
+        <div class="controles">
+            <input type="text" id="cliente" placeholder="Nombre del cliente" />
+
+            <!-- Botones de acción -->
+            <button id="agregar-cliente">Agregar</button>
+            <button id="buscar-cliente" class="btn-secundario">Buscar</button>
+            <button id="eliminar-cliente" class="btn-danger">Eliminar</button>
+        </div>
+        <div id="lista-set" class="lista"></div>
+        <div class="info">
+            Set garantiza que cada cliente sea único, evitando duplicados.
+        </div>
+    </div>
+
+    <script src="inventario.js"></script>
+</body>
+</html>

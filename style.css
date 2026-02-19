@@ -1,0 +1,162 @@
+/* Variables */
+:root {
+  --bg-main: #f4f6f8;
+  --bg-card: #ffffff;
+  --color-primary: #1f3c88;
+  --color-secondary: #2ecc71;
+  --color-danger: #e74c3c;
+  --color-text: #333;
+  --color-muted: #6c757d;
+  --color-accent: #fff3cd;
+}
+/* estilo del body */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg-main);
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  color: var(--color-text);
+}
+/* Título Principal */
+h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--color-primary);
+}
+
+/* título secundario */
+h2 {
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+/* sección */
+.section {
+  background: var(--bg-card);
+  padding: 1.8rem;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* controles */
+.controles {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+/* input */
+input {
+  padding: 0.6rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  min-width: 180px;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+/* Botones  */
+button {
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: none;
+  background: var(--color-primary);
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #162a5f;
+}
+
+.btn-secundario {
+  background: var(--color-secondary);
+}
+
+.btn-secundario:hover {
+  background: #27ae60;
+}
+
+.btn-danger {
+  background: var(--color-danger);
+}
+
+.btn-danger:hover {
+  background: #c0392b;
+}
+
+/* Lista de productos */
+.lista {
+  background: #f9fafb;
+  padding: 1rem;
+  border-radius: 8px;
+  min-height: 4rem;
+}
+
+/* productos - clientes */
+.item {
+  padding: 0.4rem 0;
+  border-bottom: 1px solid #eaeaea;
+  font-size: 0.95rem;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+/* clase desde Js */
+.resaltar {
+  background: var(--color-accent);
+  padding: 0.6rem;
+  border-radius: 6px;
+  margin-top: 0.8rem;
+  font-size: 0.9rem;
+}
+
+/*cuadro de información */
+.info {
+  margin-top: 0.7rem;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  font-style: italic;
+}
+
+/*  TOAST  */
+.toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 6px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.3s ease;
+  z-index: 9999;
+  font-size: 0.9rem;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast.success {
+  background: #28a745;
+}
+
+.toast.error {
+  background: #dc3545;
+}
+
+.toast.info {
+  background: #007bff;
+}
